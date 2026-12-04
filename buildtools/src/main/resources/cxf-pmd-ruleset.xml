@@ -79,6 +79,7 @@
         <exclude name="UnnecessaryWarningSuppression" />
         <exclude name="TypeNameMismatch" />
         <exclude name="ReplaceJavaUtilVector" />
+        <exclude name="ControlFlowInTest" />
     </rule>
     <rule ref="category/java/design.xml" >
         <exclude name="AvoidCatchingGenericException" />
